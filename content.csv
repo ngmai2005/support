@@ -55,10 +55,6 @@ Nếu quên mật khẩu thi thì phải làm sao?;Báo giám thị hoặc quả
 
 Lỗi “Đã đăng nhập trên máy khác” thì xử lý ra sao?;Thoát khỏi máy cũ nếu còn truy cập, hoặc nhờ quản trị viên hủy phiên đăng nhập.
 
-Phần mềm báo “Không tải được đề thi”, phải làm gì?;Ping thử địa chỉ server thi, tắt tạm firewall, kiểm tra lại Wi-Fi nội bộ.
-
-Cách kiểm tra kết nối mạng nội bộ bằng lệnh nào?;Mở CMD → gõ ping <địa chỉ_server_thi>.
-
 Nếu antivirus chặn phần mềm, nên xử lý thế nào?;Tạm tắt phần mềm diệt virus khi vào phòng thi.
 
 Màn hình bị đen hoặc trắng, phần mềm không phản hồi?;Nhấn Ctrl + Alt + Delete → mở Task Manager → End Task phần mềm PMT.
